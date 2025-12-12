@@ -1,5 +1,6 @@
 {
     "origin":"lily",
     "location":"ignore",
-    "target":".\\_update.ps1"
+    "target":".\\_update.ps1",
+    "version":"0.1.0" // modpack version
 }
